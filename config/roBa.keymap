@@ -4,8 +4,14 @@
 #include <dt-bindings/zmk/pointing.h>
 
 &mt {
-    flavor = "balanced";
+    flavor = "tap-preferred";
+    tapping-term-ms = <150>;
     quick-tap-ms = <0>;
+};
+
+&lt {
+    flavor = "tap-preferred";
+    tapping-term-ms = <150>;
 };
 
 &trackball {
