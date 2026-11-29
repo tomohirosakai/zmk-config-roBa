@@ -139,10 +139,10 @@
 
         mac_layer {
             bindings = <
-&kp Q             &kp W       &kp E             &kp R             &kp T                                        &kp Y             &kp U    &kp I                  &kp O    &kp P
-&mt LEFT_SHIFT A  &kp S       &kp D             &kp F             &kp G      &lt 9 ESCAPE       &kp MINUS      &kp H             &lt 8 J  &mt LEFT_SHIFT K       &kp L    &mt RIGHT_SHIFT SEMICOLON
-&mt LEFT_GUI Z    &kp X       &kp C             &kp V             &kp B      &kp EQUAL          &kp BACKSLASH  &kp N             &lt 8 M  &mt RIGHT_SHIFT COMMA  &kp DOT  &mt RIGHT_GUI SLASH
-&kp LEFT_WIN      &kp ESCAPE  &kp LEFT_CONTROL  &lt 3 LANGUAGE_2  &kp SPACE  &kp BACKSPACE      &kp ENTER      &lt 4 LANGUAGE_1                                           &kp RIGHT_WIN
+&kp Q                   &kp W       &kp E             &kp R             &kp T                                        &kp Y             &kp U    &kp I                  &kp O    &kp P
+&mt LEFT_SHIFT A        &kp S       &kp D             &kp F             &kp G      &lt 9 ESCAPE       &kp MINUS      &kp H             &lt 8 J  &mt LEFT_SHIFT K       &kp L    &mt RIGHT_SHIFT MINUS
+&mt LEFT_GUI Z          &kp X       &kp C             &kp V             &kp B      &kp EQUAL          &kp BACKSLASH  &kp N             &lt 8 M  &mt RIGHT_SHIFT COMMA  &kp DOT  &mt RIGHT_GUI SLASH
+&mt LEFT_ALT SEMICOLON  &kp ESCAPE  &kp LEFT_CONTROL  &lt 3 LANGUAGE_2  &kp SPACE  &kp BACKSPACE      &kp ENTER      &lt 4 LANGUAGE_1                                           &mt RIGHT_ALT BACKSLASH
             >;
 
             sensor-bindings = <&inc_dec_kp PAGE_UP PAGE_DOWN>;
